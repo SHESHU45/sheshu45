@@ -125,9 +125,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">🌊 <a href="https://github.com/SHESHU45/airflow">Apache Airflow (Open Source)</a></h3>
-      <p>Open-source contributor to Apache Airflow — authoring, scheduling, and monitoring distributed Python DAG workflows and data pipelines.</p>
-      <p><code>Open Source</code> <code>Python</code> <code>DAG Orchestration</code></p>
+      <h3 align="left">⚡ <a href="https://github.com/dsx-ai-factory/infra-controller">NVIDIA Infra Controller (Open Source)</a></h3>
+      <p>Open-source contributor to NVIDIA Infra Controller — automating bare-metal lifecycle management: hardware discovery, firmware validation, DPU provisioning, network isolation, and tenant sanitization for AI factory-scale infrastructure.</p>
+      <p><code>Open Source</code> <code>Rust</code> <code>Go</code> <code>Bare Metal</code> <code>DPU</code> <code>Temporal</code></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="left">🚀 <a href="https://github.com/SHESHU45/argo-workflows">Argo Workflows (Open Source)</a></h3>
