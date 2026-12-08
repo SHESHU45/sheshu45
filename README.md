@@ -67,7 +67,7 @@
       <br/><br/>
       <p align="left">
         🎓 <b>IIIT Lucknow</b> — B.Tech in CS <i>(CGPA: 8.05)</i><br/>
-        🌐 <b>Open Source:</b> <code>apache/airflow</code> & <code>argoproj/argo-workflows</code><br/>
+        🌐 <b>Open Source:</b> <code>dsx-ai-factory/infra-controller</code> & <code>argoproj/argo-workflows</code><br/>
         ⚡ <b>Focus:</b> Distributed Systems, K8s Orchestration & AI Agents
       </p>
     </td>
