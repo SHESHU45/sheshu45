@@ -147,7 +147,7 @@
   <tr>
     <td align="center" width="100%">
       <img
-        src="https://streak-stats.demolab.com?user=SHESHU45&theme=tokyonight&hide_border=true&background=0D1117&ring=915EFF&fire=00CEA8&currStreakLabel=915EFF&timezone=Asia%2FKolkata"
+        src="https://streak-stats.demolab.com?user=SHESHU45&theme=tokyonight&hide_border=true&background=0D1117&ring=915EFF&fire=00CEA8&currStreakLabel=915EFF"
         width="100%"
         alt="GitHub Streak"
       />
