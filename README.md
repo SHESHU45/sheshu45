@@ -54,7 +54,7 @@
         <b>🔵 QiCAP.Ai (HFT) — Software Development Engineer Intern</b> <i>(Feb 2026 – Jun 2026)</i><br/>
         <sub><code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Ansible</code> <code>Linux</code></sub><br/>
         • Built an internal low-latency trading configuration & 1-click SSH/Ansible deployment platform for Linux servers.<br/>
-        • Implemented RBAC maker-checker workflows, audit logging, and dynamic gateway throttling.
+        • Implemented RBAC maker-checker workflows, audit logging and dynamic gateway throttling.
       </p>
       <p>
         <b>🟢 Groww — Software Development Engineer Intern</b> <i>(Jul 2025 – Jan 2026)</i><br/>
